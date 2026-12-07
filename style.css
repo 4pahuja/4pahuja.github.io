@@ -1,0 +1,131 @@
+:root {
+  --bg: #fbfbf9;
+  --text: #1d2125;
+  --muted: #5c6670;
+  --link: #1a5fa8;
+  --rule: #dde0e3;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15181c;
+    --text: #e4e6e8;
+    --muted: #9aa3ac;
+    --link: #7ab3ef;
+    --rule: #2c3238;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { font-size: 112.5%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+main {
+  max-width: 36rem;
+  margin: 0 auto;
+  padding: 4rem 1.25rem 3rem;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.photo {
+  flex: none;
+  width: 8.5rem;
+  height: 8.5rem;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--rule);
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.6rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+section { margin-top: 3rem; }
+
+p { margin: 0 0 1rem; }
+
+.role {
+  margin: 0.6rem 0 1rem;
+  color: var(--muted);
+}
+
+nav { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; }
+
+a {
+  color: var(--link);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: 5.5rem 1fr;
+  gap: 0.35rem 1rem;
+  margin: 0;
+}
+dt { color: var(--muted); }
+dd { margin: 0; }
+
+.items {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.items li {
+  padding: 1rem 0;
+  border-top: 1px solid var(--rule);
+}
+.items li:last-child { border-bottom: 1px solid var(--rule); }
+.items span { display: block; }
+.title { font-weight: 600; }
+.desc { margin-bottom: 0.1rem; }
+.meta { color: var(--muted); font-size: 0.95rem; }
+.links { margin-top: 0.15rem; font-size: 0.95rem; }
+.links a { margin-right: 0.9rem; }
+
+footer {
+  margin-top: 4rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 30rem) {
+  html { font-size: 106.25%; }
+  main { padding-top: 2.5rem; }
+  h1 { font-size: 2.2rem; }
+  header { flex-direction: column-reverse; align-items: flex-start; }
+  .photo { width: 6.5rem; height: 6.5rem; }
+  dl { grid-template-columns: 1fr; gap: 0; }
+  dd { margin-bottom: 0.6rem; }
+}
