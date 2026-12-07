@@ -1,8 +1,8 @@
 :root {
-  --bg: #fbfbf9;
-  --text: #1d2125;
+  --bg: #ffffff;
+  --text: #000000;
   --muted: #5c6670;
-  --link: #1a5fa8;
+  --link: #1a56ff;
   --rule: #dde0e3;
   color-scheme: light;
 }
