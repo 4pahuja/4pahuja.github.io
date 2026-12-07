@@ -4,7 +4,7 @@
   --muted: #5c6670;
   --link: #1a5fa8;
   --rule: #dde0e3;
-  color-scheme: light dark;
+  color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
   :root {
